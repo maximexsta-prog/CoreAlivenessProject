@@ -9,6 +9,11 @@
 /retraite-dws-oct-2026/*  /retraite-dws-nov-2026/:splat  301
 /dws                      /retraite-dws-nov-2026/?lang=en  301
 
+# Version 3 de la page Come Alive renommee en version 2 (21 dec 2026) ;
+# l'ancienne version 2 est gardee dans /retraite-dws-nov-2026/archive2/
+/retraite-dws-nov-2026/version3     /retraite-dws-nov-2026/version2/  301
+/retraite-dws-nov-2026/version3/*   /retraite-dws-nov-2026/version2/  301
+
 # Edition de novembre 2026 annulee : le tunnel de reservation est ferme et renvoie
 # vers la page de la retraite, qui recueille les courriels pour la prochaine edition.
 # 302 (temporaire) et non 301 : un 301 reste en memoire dans les navigateurs, et
