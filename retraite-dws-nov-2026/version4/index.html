@@ -14,6 +14,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3">
+<link rel="preload" as="image" href="/wp-content/uploads/2026/12/come-alive-v4/hero-bateau.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Josefin+Sans:wght@300;400;600;700&amp;family=Great+Vibes&amp;display=swap" rel="stylesheet">
@@ -83,7 +84,7 @@
   .hero .hosts{ font-size:18px; margin-bottom:20px; }
   .facts{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 22px; padding:0; list-style:none; }
   .facts li{ border:1.5px solid var(--line); border-radius:99px; padding:7px 12px 5px; font-size:14.5px; font-weight:400; letter-spacing:.03em; }
-  .hero-photo{ background:url(/wp-content/uploads/2026/05/dws-grimpeurs-falaise-depuis-le-bateau-1157x1536.jpg) 58% center/cover no-repeat; min-height:420px; }
+  .hero-photo{ background:url(/wp-content/uploads/2026/12/come-alive-v4/hero-bateau.webp) 58% center/cover no-repeat; min-height:420px; }
 
   /* sections */
   .intro p{ font-size:20px; }
@@ -95,7 +96,7 @@
   .dark h2{ color:#FFF7F0; } .dark .rule{ background:#FFF7F0; }
 
   .moments{ padding-bottom:0; }
-  .moments p{ max-width:820px; margin:0 auto; text-align:center; }
+  .moments p{ max-width:820px; margin:0 auto; text-align:center; text-wrap:balance; }
   .moments .lead{ font-size:clamp(29px,3.7vw,45px); line-height:1.25; }
   .moments .end{ font-size:19px; margin-top:20px; }
 
@@ -132,7 +133,7 @@
 
   .hosts-grid{ display:grid; grid-template-columns:1fr 1fr; gap:48px; }
   .host .photo-tall{ width:min(100%, 300px); margin-bottom:22px; }
-  .host .role{ font-weight:600; letter-spacing:.16em; font-size:13px; text-transform:uppercase; color:var(--sea); margin-bottom:10px; }
+  .host .role{ font-weight:600; letter-spacing:.14em; font-size:14px; text-transform:uppercase; color:#19665F; margin-bottom:10px; }
   .host h3{ font-family:'Cormorant Garamond',Georgia,serif; font-size:34px; font-weight:500; letter-spacing:.02em; text-transform:none; margin-bottom:8px; }
   .host p{ font-size:17px; }
 
@@ -153,7 +154,7 @@
 
   ol.steps{ list-style:none; counter-reset:s; padding:0; margin:20px 0 0; display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
   ol.steps li{ counter-increment:s; background:var(--bg2); border-radius:6px; padding:24px 20px 20px; font-size:17px; line-height:1.45; }
-  ol.steps li:before{ content:counter(s); display:block; font-family:'Cormorant Garamond',Georgia,serif; font-size:40px; line-height:1; margin-bottom:10px; }
+  ol.steps li:before{ content:counter(s); display:block; font-family:'Cormorant Garamond',Georgia,serif; font-size:40px; line-height:1; margin-bottom:10px; font-variant-numeric:lining-nums; }
 
   details{ border-top:1px solid var(--line); padding:4px 0; }
   details:last-of-type{ border-bottom:1px solid var(--line); }
@@ -180,14 +181,14 @@
   .close .contact .sep{ padding:0 4px; }
 
   footer{ padding:40px 0 60px; text-align:center; font-size:14px; letter-spacing:.2em; text-transform:uppercase; }
-  footer a{ text-decoration:none; }
+  footer a{ text-decoration:none; display:inline-block; padding:14px 10px; }
 
   @media (max-width: 860px){
     section{ padding:68px 0; }
     .hero{ grid-template-columns:1fr; min-height:0; }
     .kicker .dot{ display:none; }
     .kicker .lieu{ display:block; }
-    .hero-photo{ order:-1; min-height:0; aspect-ratio:4/3; background-position:60% 45%; }
+    .hero-photo{ order:-1; min-height:0; aspect-ratio:4/3; max-height:62vh; width:100%; background-position:60% 45%; }
     .split, .hosts-grid, .two, .rooms, .dayrow{ grid-template-columns:1fr; }
     .split .photo-tall{ order:-1; }
     .split .photo-tall.land{ aspect-ratio:4/3; }
@@ -245,13 +246,11 @@
 <section class="why">
   <div class="wrap split">
     <div>
-      <div class="kicker">Why come all this way?</div>
-      <div class="rule"></div>
       <p class="lead">You can do yoga at home. You can climb at the gym down the street. Here, both happen on the same bay, with the same small group, and one gets you ready for the other.</p>
-      <p>On the mat, you practise slowing down and breathing. On the rock, when your heart starts racing, you go back to that breath. It's how Amélie climbs: breathing through a committing move instead of gripping tighter.</p>
+      <p>On the mat, you practise slowing down and breathing. On the rock, when your heart starts racing, you go back to that breath. It's how Amélie climbs.</p>
       <p>We'd love for you to go home with more energy and motivation, and feeling more present with yourself.</p>
     </div>
-    <div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/05/9ea86227-4621-474a-b543-3f225126d3d4-1157x1536.jpeg); background-position:60% center;" role="img" aria-label="Kayaking between limestone islands"></div>
+    <div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/kayak.webp); background-position:60% center;" role="img" aria-label="Kayaking between limestone islands"></div>
   </div>
 </section>
 
@@ -259,8 +258,8 @@
 <section class="invite bg2">
   <div class="wrap split">
     <div class="duo">
-      <figure><div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/05/maxime-hote-2026.jpg); background-position:center 25%;" role="img" aria-label="Maxime"></div><figcaption>Maxime</figcaption></figure>
-      <figure><div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/12/come-alive-amelie.jpg); background-position:30% 70%;" role="img" aria-label="Amélie"></div><figcaption>Amélie</figcaption></figure>
+      <figure><div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/maxime.webp); background-position:center 25%;" role="img" aria-label="Maxime"></div><figcaption>Maxime</figcaption></figure>
+      <figure><div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/amelie.webp); background-position:30% 70%;" role="img" aria-label="Amélie"></div><figcaption>Amélie</figcaption></figure>
     </div>
     <div class="body">
       <h2>A personal invitation</h2>
@@ -283,7 +282,7 @@
     <p style="font-size:17px;">The weather and the tides shape each day, so the order can change on site.</p>
     <div class="days">
       <div class="dayrow">
-        <div class="pic" style="background-image:url(/wp-content/uploads/2026/05/IMG_20180824_172313-1-scaled-1-1024x768.jpg); background-position:center center;" role="img" aria-label="A group resting on a wooden boat in the bay"></div>
+        <div class="pic" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/jour1-bateau.webp); background-position:center center;" role="img" aria-label="A group resting on a wooden boat in the bay"></div>
         <div>
           <div class="num">Day 01 · Boat ride and gentle yoga</div>
           <h3>Slow down</h3>
@@ -291,7 +290,7 @@
         </div>
       </div>
       <div class="dayrow">
-        <div class="pic" style="background-image:url(/wp-content/uploads/2026/05/unnamed-1152x1536.webp); background-position:center 48%;" role="img" aria-label="Roped climbing above a small beach, with an island behind"></div>
+        <div class="pic" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/jour2-corde.webp); background-position:center 48%;" role="img" aria-label="Roped climbing above a small beach, with an island behind"></div>
         <div>
           <div class="num">Day 02 · Yoga and roped climbing</div>
           <h3>Tune in</h3>
@@ -301,7 +300,7 @@
       </div>
       <div class="dayrow">
         <!-- VIDEO 2 : kayak ou villages flottants -->
-        <div class="pic" style="background-image:url(/wp-content/uploads/2026/05/pexels-photo-30667599-scaled-1-1536x1024.jpeg); background-position:center 60%;" role="img" aria-label="A floating fishing village in the bay"></div>
+        <div class="pic" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/jour3-village.webp); background-position:center 60%;" role="img" aria-label="A floating fishing village in the bay"></div>
         <div>
           <div class="num">Day 03 · Kayak and floating villages</div>
           <h3>Look around</h3>
@@ -311,7 +310,7 @@
       </div>
       <div class="dayrow">
         <!-- VIDEO 3 : quelqu'un qui lache prise et tombe a l'eau -->
-        <div class="pic" style="background-image:url(/wp-content/uploads/2026/05/image-8.jpg); background-position:center 72%;" role="img" aria-label="Three climbers on a limestone cliff above the water, without ropes"></div>
+        <div class="pic" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/jour4-dws.webp); background-position:center 72%;" role="img" aria-label="Three climbers on a limestone cliff above the water, without ropes"></div>
         <div>
           <div class="num">Day 04 · Deep water solo</div>
           <h3>Let go</h3>
@@ -321,7 +320,7 @@
       </div>
       <div class="dayrow">
         <!-- VIDEO 4 : Amelie qui pratique ou enseigne, des qu'on l'a -->
-        <div class="pic" style="background-image:url(/wp-content/uploads/2026/05/image-8-1.jpg); background-position:60% 40%;" role="img" aria-label="Limestone islands seen from above, with the sun low over the water"></div>
+        <div class="pic" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/jour5-baie.webp); background-position:60% 40%;" role="img" aria-label="Limestone islands seen from above, with the sun low over the water"></div>
         <div>
           <div class="num">Day 05 · Sunrise practice</div>
           <h3>Take it home</h3>
@@ -342,7 +341,7 @@
       <p>Fishing families live here in floating villages. We paddle around the houses and eat out on the water too: traditional Vietnamese meals, shared with the group, some of them in floating restaurants.</p>
       <p>Rain and the sea have carved the rock over time, and at the foot of many cliffs the sea has cut an overhang. That is what makes deep water solo possible here.</p>
     </div>
-    <div class="photo-tall land" style="background-image:url(/wp-content/uploads/2026/05/1563711229-1536x1024.jpg); background-position:45% 100%;" role="img" aria-label="A limestone island and a small boat in Lan Ha Bay, with the overhang cut by the sea at its foot"></div>
+    <div class="photo-tall land" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/ile.webp); background-position:45% 100%;" role="img" aria-label="A limestone island and a small boat in Lan Ha Bay, with the overhang cut by the sea at its foot"></div>
   </div>
 </section>
 
@@ -362,7 +361,7 @@
     </div>
     <p class="from-who">On the water with Maxime</p>
     <div class="split">
-    <div class="photo-tall land" style="background-image:url(/wp-content/uploads/2026/05/img_0850-2-1024x691.jpg); background-position:49% 30%;" role="img" aria-label="A climber on a limestone wall above the water"></div>
+    <div class="photo-tall land" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/grimpeur.webp); background-position:49% 30%;" role="img" aria-label="A climber on a limestone wall above the water"></div>
     <div class="quotes">
       <div class="quote"><p>“This Deep Water Solo tour was recommended to me and I am very grateful for it. Max was very encouraging and funny, even when I was scared to jump. They don't do this just as a job — they genuinely love climbing and enjoy meeting new people. Thank you so much for this wonderful experience of climbing, kayaking, and nature — especially Max”</p><p class="who">Fiona</p></div>
       <div class="quote"><p>“I had an incredible time. The views were stunning and the climbing delivered a great adrenaline rush. I didn't have much climbing experience, but I absolutely loved it. Thanks to Max who made me feel safe and helped me when I needed it. They encouraged me to push my limits, which made the experience even better.”</p><p class="who">Alex</p></div>
@@ -379,14 +378,14 @@
     <div class="rule"></div>
     <div class="hosts-grid">
       <div class="host">
-        <div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/12/come-alive-maxime-bateau.jpg); background-position:left center;" role="img" aria-label="Maxime St-Arnault with a group on a boat"></div>
+        <div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/maxime-bateau.webp); background-position:left center;" role="img" aria-label="Maxime St-Arnault with a group on a boat"></div>
         <div class="role">Adventure host</div>
         <h3>Maxime St-Arnault</h3>
         <p>A certified outdoor guide from Quebec (FQME), Maxime has been guiding since 2018 and has coached hundreds of climbers, from first-timers to experienced. He knows Cat Ba and Lan Ha Bay from climbing and working there.</p>
         <p>He especially likes working with people who arrive with fear, or who feel held back by their head.</p>
       </div>
       <div class="host">
-        <div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/08/amelie-rondole.jpg); background-position:center 30%;" role="img" aria-label="Amélie Rondole climbing"></div>
+        <div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/amelie-harnais.webp); background-position:center 30%;" role="img" aria-label="Amélie Rondole climbing"></div>
         <div class="role">Yoga &amp; mindfulness</div>
         <h3>Amélie Rondole</h3>
         <p>French and based in Hong Kong, Amélie has been teaching yoga for 8 years (RYT-500). Her sessions use breath, conscious movement and sound relaxation to calm the nervous system.</p>
@@ -398,7 +397,7 @@
 
 <!-- ====== HÉBERGEMENT ET PRIX ====== -->
 <!-- VIDEO 5 : repas, soiree ou coucher de soleil. Une photo de la plateforme irait aussi ici. -->
-<div class="photo-wide" style="background-image:url(/wp-content/uploads/2026/05/Baie-dHalong-Cat-Ba3-1600x1062-2-1536x1020.jpg); background-position:center 70%;" role="img" aria-label="Boats at anchor near Cat Ba, with the sun low over the water"></div>
+<div class="photo-wide" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/soleil-bas.webp); background-position:center 70%;" role="img" aria-label="Boats at anchor near Cat Ba, with the sun low over the water"></div>
 <section id="price">
   <div class="wrap">
     <h2>Accommodation &amp; price</h2>
@@ -439,7 +438,7 @@
 <!-- ====== ÇA FONCTIONNE, MÊME SI ====== -->
 <section class="even bg2">
   <div class="wrap split" style="align-items:start;">
-    <div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/12/come-alive-bateau-chapeau.jpg); background-position:40% center;" role="img" aria-label="Watching a climber on the cliff from the boat"></div>
+    <div class="photo-tall" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/chapeau.webp); background-position:40% center;" role="img" aria-label="Watching a climber on the cliff from the boat"></div>
     <div>
     <h2>It works, even if…</h2>
     <div class="rule"></div>
@@ -469,7 +468,7 @@
   </div>
 </section>
 
-<div class="photo-wide" style="background-image:url(/wp-content/uploads/2026/05/caption.jpg); background-position:center 38%;" role="img" aria-label="Roped climbing above a beach between limestone cliffs"></div>
+<div class="photo-wide" style="background-image:url(/wp-content/uploads/2026/12/come-alive-v4/corde-plage.webp); background-position:center 38%;" role="img" aria-label="Roped climbing above a beach between limestone cliffs"></div>
 
 <!-- ====== FAQ ====== -->
 <section>
@@ -522,7 +521,7 @@
 
 <footer>
   <div>Core Aliveness Project</div>
-  <div style="margin-top:12px; letter-spacing:.1em;"><a href="/politique-de-confidentialite/?lang=en">Privacy policy</a></div>
+  <div style="margin-top:2px; letter-spacing:.1em;"><a href="/politique-de-confidentialite/?lang=en">Privacy policy</a></div>
 </footer>
 
 <div class="bar"><span class="from">From USD 1,550</span><a class="btn" href="#join">Get the dates</a></div>
